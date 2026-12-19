@@ -70,7 +70,18 @@ Covers validation, duplicate handling, bad/unknown IDs, mass-assignment protecti
 - No frontend tests yet (manual testing of each workflow only).
 
 ## Screenshots
-_Add 3–4 screenshots (Dashboard, Services, Incidents) or a short demo link here._
+
+### Dashboard
+![OpsPulse Dashboard](docs/screenshots/dashboard.png)
+
+### Services
+![OpsPulse Services](docs/screenshots/services.png)
+
+### Deployments
+![OpsPulse Deployments](docs/screenshots/deployments.png)
+
+### Incidents
+![OpsPulse Incidents](docs/screenshots/incidents.png)
 
 ## AI development experience – Code0
 | # | Task | What I asked Code0 | How it helped | What I verified myself | Outcome |

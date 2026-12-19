@@ -7,7 +7,8 @@ import Incidents from './components/Incidents.jsx';
 const TABS = { Dashboard, Services, Deployments, Incidents };
 
 export default function App() {
-  const [tab, setTab] = useState('Dashboard');
+  const param = new URLSearchParams(window.location.search).get('tab');
+  const [tab, setTab] = useState(TABS[param] ? param : 'Dashboard');
   const Page = TABS[tab];
   return (
     <div className="app">
